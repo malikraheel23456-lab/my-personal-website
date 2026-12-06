@@ -107,3 +107,18 @@
 .mini-chart i{display:block;flex:1;background:linear-gradient(#86e1f6,#4b91c6);border-radius:2px 2px 0 0;box-shadow:0 0 8px #55c5ed22}
 @media(max-width:900px){.inner-hero{grid-template-columns:1fr;gap:28px;padding:70px 7% 40px}.research-visual{width:100%;max-width:580px;min-height:310px;margin:0 auto}}
 @media(max-width:520px){.research-visual{padding:18px;min-height:300px}.visual-meta,.visual-foot{left:14px;right:14px;font-size:7px}.pred-flow{grid-template-columns:1fr;gap:6px;margin:35px 0}.pred-arrow{transform:rotate(90deg)}.pred-source,.pred-result,.pred-engine{min-height:65px}.mini-chart{height:25px}}
+
+
+/* Compact four-card research sections */
+.topic-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 4px}
+.topic-card{min-height:112px;padding:17px 15px;border:1px solid #2d4965;border-radius:8px;background:linear-gradient(145deg,#12263b,#0d1b2d);transition:transform .2s,border-color .2s,background .2s}
+.topic-card:hover{transform:translateY(-3px);border-color:#75c9eb;background:linear-gradient(145deg,#173652,#10243a)}
+.topic-card h3{margin:0 0 9px!important;font:600 13px var(--display)!important;color:#e8f4ff!important;line-height:1.35}
+.topic-card p{margin:0;color:#9fb4c9;font-size:10px;line-height:1.65}
+.opt-class-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:28px 4px}
+.opt-class{min-height:82px;padding:13px 15px;border:1px solid #42617d;border-radius:8px;background:#10253b;display:flex;flex-direction:column;gap:5px;box-shadow:0 8px 22px #0003}
+.opt-class b{font-size:8px;letter-spacing:.15em;color:#79cfee}
+.opt-class strong{font:600 14px var(--display);color:#edf7ff;letter-spacing:.04em}
+.opt-class span{font-size:9px;color:#91a9c3}
+@media(max-width:900px){.topic-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.topic-cards{grid-template-columns:1fr 1fr;gap:8px}.topic-card{min-height:105px;padding:13px 11px}.topic-card h3{font-size:12px!important}.topic-card p{font-size:9px}.opt-class-grid{gap:8px}.opt-class{padding:11px;min-height:76px}}
