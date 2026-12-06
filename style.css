@@ -47,3 +47,9 @@
 .home-scroll{position:absolute;left:9%;bottom:24px;color:#8297b1;font-size:8px;letter-spacing:.2em}.home-scroll span{color:#78d7f4;margin-left:9px;}
 @media(max-width:1050px){.home-reference{padding-left:6%;padding-right:6%;gap:4%}.home-copy h1{font-size:clamp(46px,6vw,68px)}.home-art{min-height:350px}.home-scroll{left:6%;}}
 @media(max-width:760px){.home-reference{grid-template-columns:1fr;min-height:auto;padding:65px 6% 90px;gap:35px}.home-copy h1{font-size:clamp(48px,12vw,70px)}.home-art{height:360px;min-height:320px;width:100%;max-width:520px;margin:0 auto}.home-bottomline{margin-top:35px;gap:13px}.home-bottomline span+span{padding-left:13px}.home-scroll{left:6%;bottom:24px;}}
+
+/* Dedicated research topic navigation */
+.research-subnav{position:sticky;top:82px;z-index:15;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:13px 5%;background:rgba(14,26,43,.96);border-bottom:1px solid #26384f;backdrop-filter:blur(16px)}
+.research-subnav a{padding:9px 15px;border:1px solid #2b405a;border-radius:5px;color:#aebfd2;font-size:11px;font-weight:700;transition:.2s}
+.research-subnav a:hover,.research-subnav a[aria-current="page"]{color:#091625;background:#8dc8f5;border-color:#8dc8f5}
+@media(max-width:760px){.research-subnav{top:72px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:10px 5%;}.research-subnav a{white-space:nowrap}}
