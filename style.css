@@ -53,3 +53,23 @@
 .research-subnav a{padding:9px 15px;border:1px solid #2b405a;border-radius:5px;color:#aebfd2;font-size:11px;font-weight:700;transition:.2s}
 .research-subnav a:hover,.research-subnav a[aria-current="page"]{color:#091625;background:#8dc8f5;border-color:#8dc8f5}
 @media(max-width:760px){.research-subnav{top:72px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:10px 5%;}.research-subnav a{white-space:nowrap}}
+
+/* Research chapter navigation, jump links and technical callouts */
+.topic-intro{padding:0 9% 28px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:start}
+.topic-intro>p{margin:0;color:#b5c4d5;font-size:14px;line-height:1.9;max-width:700px}
+.topic-jump{display:flex;flex-wrap:wrap;gap:8px}
+.topic-jump span{width:100%;font-size:9px;letter-spacing:.17em;color:var(--blue);font-weight:700;margin-bottom:3px}
+.topic-jump a{font-size:10px;color:#b9cadd;border:1px solid #2b405a;border-radius:4px;padding:6px 9px}
+.topic-jump a:hover{border-color:var(--blue);color:var(--blue)}
+.topic-index{font-size:8px!important;letter-spacing:.18em;color:var(--blue)!important;font-weight:700;margin:0 0 8px!important}
+.topic-block h3{font:600 15px var(--display);color:#e7f2fc;margin:18px 0 6px}
+.topic-block ol{padding-left:20px}.topic-block li{margin:7px 0;line-height:1.8}
+.concept-strip{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 5px;padding:18px;background:#0d1b2d;border:1px solid #2b405a;border-radius:6px}
+.concept-strip span{font-size:9px;letter-spacing:.1em;font-weight:700;color:#d5e9f8}.concept-strip b{color:var(--blue)}
+.formula-panel{display:flex;flex-direction:column;gap:9px;margin:20px 0 5px;padding:20px;background:#0a1727;border:1px solid #365573;border-radius:6px}
+.formula-panel>span{font-size:8px;letter-spacing:.18em;color:var(--blue);font-weight:700}
+.formula-panel code{font:500 15px/1.6 ui-monospace,monospace;color:#e3f2ff;white-space:normal}
+.formula-panel small{font-size:10px;color:#8fa6bf}
+.topic-footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.topic-footer a{color:var(--blue)}
+@media(max-width:760px){.topic-intro{grid-template-columns:1fr;padding:0 6% 20px}.topic-jump{gap:6px}.topic-jump a{font-size:9px}.concept-strip{gap:7px}.concept-strip span{font-size:8px}.formula-panel code{font-size:12px}}
