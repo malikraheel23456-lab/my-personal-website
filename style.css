@@ -122,3 +122,26 @@
 .opt-class span{font-size:9px;color:#91a9c3}
 @media(max-width:900px){.topic-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.topic-cards{grid-template-columns:1fr 1fr;gap:8px}.topic-card{min-height:105px;padding:13px 11px}.topic-card h3{font-size:12px!important}.topic-card p{font-size:9px}.opt-class-grid{gap:8px}.opt-class{padding:11px;min-height:76px}}
+
+
+/* How I Deliver: expertise and business-value cards */
+.deliver-subheading{margin:8px 0 22px}
+.deliver-subheading>span{font-size:9px;font-weight:700;letter-spacing:.18em;color:var(--blue)}
+.deliver-subheading h3{font:600 25px var(--display);margin:7px 0 4px;color:#eaf4ff}
+.deliver-subheading p{font-size:12px;color:var(--muted);margin:0}
+.expertise-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.expertise-card{position:relative;min-height:245px;padding:22px 19px;background:linear-gradient(145deg,#142943,#101e31);border:1px solid #2b405a;border-radius:9px;transition:.22s}
+.expertise-card:hover,.value-step:hover{transform:translateY(-4px);border-color:#70bce8}
+.expertise-card>b,.value-step>b{font:500 11px var(--display);color:var(--blue)}
+.expertise-mark{font-size:25px;color:#8dc8f5;margin:13px 0 4px}
+.expertise-card h3{font:600 17px/1.35 var(--display);margin:8px 0 9px}
+.expertise-card p,.value-step p{font-size:11px;line-height:1.75;color:#aebfd1;margin:0 0 17px}
+.expertise-card small{display:block;margin-top:auto;color:#7594b3;font-size:8px;line-height:1.6;letter-spacing:.08em;font-weight:700}
+.value-heading{margin-top:62px}
+.value-process-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.value-step{min-height:218px;padding:20px 16px;border:1px solid #2b405a;border-radius:9px;background:#111f32;transition:.22s}
+.value-step .step-tag{display:block;margin:14px 0 9px;color:#80c9ef;font-size:8px;font-weight:700;letter-spacing:.15em}
+.value-step h3{font:600 15px/1.4 var(--display);margin:0 0 9px;color:#edf5fd}
+@media(max-width:1050px){.expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.value-process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.expertise-grid{grid-template-columns:1fr 1fr;gap:9px}.expertise-card{min-height:230px;padding:16px 13px}.expertise-card h3{font-size:14px}.expertise-card p{font-size:10px}.expertise-card small{font-size:7px}.value-process-grid{grid-template-columns:1fr 1fr;gap:9px}.value-step{min-height:205px;padding:16px 13px}.value-step h3{font-size:14px}.value-step p{font-size:10px}}
+@media(max-width:390px){.expertise-grid,.value-process-grid{grid-template-columns:1fr}}
